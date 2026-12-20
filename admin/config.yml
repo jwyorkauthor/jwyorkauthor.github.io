@@ -1,0 +1,71 @@
+# York author website — GitHub Pages configuration.
+backend:
+  name: github
+  repo: jwyorkauthor/jwyorkauthor.github.io
+  branch: main
+  base_url: https://york-author-login.jwyork-author.workers.dev
+  auth_endpoint: auth
+media_folder: assets
+public_folder: /assets
+site_url: "https://jwyorkauthor.github.io"
+display_url: "https://jwyorkauthor.github.io"
+locale: en
+collections:
+  - name: catalogue
+    label: Books
+    files:
+      - name: books
+        label: Manage all books
+        file: content/books.json
+        format: json
+        fields:
+          - label: Books
+            name: books
+            widget: list
+            summary: '{{fields.title}} — {{fields.author}}'
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Author, name: author, widget: select, options: ["Joseph York", "J.W. York"]}
+              - {label: Series name (leave blank for a standalone), name: series, widget: string, required: false}
+              - {label: Book number, name: number, widget: number, value_type: int, min: 1, default: 1, required: false}
+              - {label: Genre, name: genre, widget: string, required: false}
+              - {label: Series description, name: seriesDescription, widget: text, required: false}
+              - {label: Book description, name: description, widget: text, required: false}
+              - {label: Availability, name: status, widget: select, options: ["Available Now", "Coming Soon", "In development", "Availability to confirm", "Edition details pending", "In development / working title"], default: "In development"}
+              - {label: Publication date (YYYY-MM-DD), name: date, widget: string, required: false}
+              - {label: Cover image, name: cover, widget: image, required: false}
+              - {label: Artwork type, name: coverKind, widget: select, options: ["Book cover", "Promotional artwork"], default: "Book cover"}
+              - {label: Amazon product page URL, name: amazon, widget: string, required: false}
+              - {label: Amazon button label, name: amazonLabel, widget: string, default: "View on Amazon", required: false}
+              - {label: Trailer URL (YouTube or MP4), name: video, widget: string, required: false}
+              - {label: Trailer label, name: videoLabel, widget: string, required: false, default: "Promotional video"}
+              - {name: id, widget: hidden, required: false, default: ""}
+              - {name: seriesId, widget: hidden, required: false, default: ""}
+  - name: settings
+    label: Website settings
+    files:
+      - name: homepage
+        label: Homepage images, contact and links
+        file: content/settings.json
+        format: json
+        fields:
+          - {label: Main heading, name: headline, widget: string}
+          - {label: Highlighted heading, name: headlineAccent, widget: string}
+          - {label: Homepage introduction, name: intro, widget: text}
+          - {label: Homepage left picture, name: heroYoung, widget: image}
+          - {label: Description of left picture (accessibility), name: heroYoungAlt, widget: string}
+          - {label: Homepage right picture, name: heroAdult, widget: image}
+          - {label: Description of right picture (accessibility), name: heroAdultAlt, widget: string}
+          - {label: Joseph York banner, name: josephBanner, widget: image}
+          - {label: J.W. York banner, name: jwBanner, widget: image}
+          - {label: Author photograph, name: portrait, widget: image}
+          - {label: Joseph York introduction, name: josephIntro, widget: text}
+          - {label: J.W. York introduction, name: jwIntro, widget: text}
+          - {label: Public contact email, name: contactEmail, widget: string, required: false, hint: "Displayed publicly through the Contact the Author email link."}
+          - {label: Email subject, name: contactSubject, widget: string, required: false}
+          - {label: Joseph York Amazon author page, name: josephAmazon, widget: string, required: false}
+          - {label: J.W. York Amazon author page, name: jwAmazon, widget: string, required: false}
+          - {label: Joseph York Facebook page, name: facebookJoseph, widget: string, required: false}
+          - {label: J.W. York Facebook page, name: facebookJW, widget: string, required: false}
+          - {label: Goodreads profile, name: goodreads, widget: string, required: false}
+          - {label: TikTok profile, name: tiktok, widget: string, required: false}

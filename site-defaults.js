@@ -1,0 +1,22 @@
+window.YORK_SETTINGS = {
+  "headline": "Two names.",
+  "headlineAccent": "Endless worlds.",
+  "intro": "Discover magical adventures for younger readers and richly imagined worlds for adults. Find your next great escape.",
+  "heroYoung": "assets/hollow-oak.png",
+  "heroYoungAlt": "The Mystery of the Broken Bond book cover",
+  "heroAdult": "assets/caelvaris.png",
+  "heroAdultAlt": "Griffin rider above the cliffs of Caelvaris",
+  "josephBanner": "assets/joseph-banner.png",
+  "jwBanner": "assets/jw-banner.png",
+  "portrait": "assets/portrait.webp",
+  "contactEmail": "jwyork.author@gmail.com",
+  "contactSubject": "Message for Joseph York",
+  "josephAmazon": "https://www.amazon.com/author/josephyork",
+  "jwAmazon": "",
+  "facebookJoseph": "",
+  "facebookJW": "",
+  "goodreads": "",
+  "tiktok": "",
+  "josephIntro": "Children’s and young adult fiction: enchanted adventures, unforgettable friendships and mysteries full of discovery.",
+  "jwIntro": "Adult fiction: epic fantasy, dark romantasy, paranormal mysteries and speculative worlds."
+};
