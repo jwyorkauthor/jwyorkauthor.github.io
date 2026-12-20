@@ -8,7 +8,9 @@
   "heroAdultAlt": "Griffin rider above the cliffs of Caelvaris",
   "josephBanner": "assets/joseph-banner.png",
   "jwBanner": "assets/jw-banner.png",
-  "portrait": "assets/portrait.webp",
+  "portrait": "/assets/insert.png",
+  "josephIntro": "Children’s and young adult fiction: enchanted adventures, unforgettable friendships and mysteries full of discovery.",
+  "jwIntro": "Adult fiction: epic fantasy, dark romantasy, paranormal mysteries and speculative worlds.",
   "contactEmail": "jwyork.author@gmail.com",
   "contactSubject": "Message for Joseph York",
   "josephAmazon": "https://www.amazon.com/author/josephyork",
@@ -16,7 +18,5 @@
   "facebookJoseph": "",
   "facebookJW": "",
   "goodreads": "",
-  "tiktok": "",
-  "josephIntro": "Children’s and young adult fiction: enchanted adventures, unforgettable friendships and mysteries full of discovery.",
-  "jwIntro": "Adult fiction: epic fantasy, dark romantasy, paranormal mysteries and speculative worlds."
+  "tiktok": ""
 }
