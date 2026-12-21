@@ -3,11 +3,11 @@
     {
       "genre": "Children’s fantasy",
       "amazon": "https://www.amazon.com/dp/B0HW6DJBK7",
-      "seriesDescription": "Friendship, magic and mystery await at a woodland academy where young familiars discover just how powerful their bonds can be.",
+      "seriesDescription": "Welcome to Hollow Oak Academy, a magical school hidden deep within an enchanted forest, where young woodland creatures discover extraordinary abilities, forge lasting friendships, and uncover ancient secrets.\n\nJoin Rowan Ashwhisker and his friends as they investigate mysterious happenings, confront unexpected dangers, and discover that the greatest magic often comes from courage, loyalty, and believing in one another.\n\nFilled with enchantment, adventure, mystery, and heartwarming friendships, this charming fantasy series invites young readers into a world where every discovery opens the door to another magical adventure.",
       "number": 1,
       "author": "Joseph York",
       "coverKind": "Book cover",
-      "date": "",
+      "date": "December 2026",
       "amazonLabel": "View on Amazon",
       "seriesId": "hollow-oak",
       "status": "Available Now",
@@ -17,7 +17,7 @@
       "videoLabel": "Silent visual teaser",
       "video": "assets/video/hollow-oak-teaser.mp4",
       "id": "hollow-oak-1",
-      "description": "Step inside Hollow Oak Academy, where Rowan Ashwhisker and his friends find that solving mysteries takes courage, cleverness and the strength of friendship. Begin with The Mystery of the Broken Bond."
+      "description": "\nWhen a mysterious disturbance threatens the magic of Hollow Oak Academy, young fox Rowan Ashwhisker and his friends embark on an adventure to uncover the truth. As ancient secrets emerge and danger draws closer, they must rely on their unique magical abilities, courage, and friendship to restore what has been broken.\n\nAn enchanting adventure filled with mystery, magic, and friendship, perfect for young readers who love extraordinary creatures and magical worlds."
     },
     {
       "genre": "Young adult paranormal mystery",
@@ -94,6 +94,24 @@
       "video": "",
       "id": "lazarus-epoch-1",
       "description": "A catastrophic eruption at Yellowstone transforms life across the country. As communities struggle to survive, families, scientists and emergency planners confront the consequences of a world turned upside down."
+    },
+    {
+      "genre": "Children Age 9 to 12",
+      "amazon": "https://www.amazon.com/Secrets-Whispering-Woods-Familiars-Hollow-ebook/dp/B0HW9TWNSB/?_encoding=UTF8&pd_rd_w=mhTUh&content-id=amzn1.sym.6747b1eb-4179-4bb2-a43f-769576f0a30d&pf_rd_p=6747b1eb-4179-4bb2-a43f-769576f0a30d&pf_rd_r=140-5374939-8451000&pd_rd_wg=EX4hE&pd_rd_r=8ab554a5-2898-4290-8088-59cc60d7a99b",
+      "seriesDescription": "\nWelcome to Hollow Oak Academy, a magical school hidden deep within an enchanted forest, where young woodland creatures discover extraordinary abilities, forge lasting friendships, and uncover ancient secrets.\n\nJoin Rowan Ashwhisker and his friends as they investigate mysterious happenings, confront unexpected dangers, and discover that the greatest magic often comes from courage, loyalty, and believing in one another.\n\nFilled with enchantment, adventure, mystery, and heartwarming friendships, this charming fantasy series invites young readers into a world where every discovery opens the door to another magical adventure.",
+      "number": 2,
+      "author": "Joseph York",
+      "coverKind": "Book cover",
+      "date": "2027-01-17",
+      "amazonLabel": "View on Amazon",
+      "seriesId": "",
+      "status": "Coming Soon",
+      "series": "The Familiars of Hollow Oak",
+      "cover": "/assets/the_secrets_of_the_whispering_woods_cover.jpg",
+      "title": "The Secrets of the Whispering Woods",
+      "videoLabel": "Promotional video",
+      "id": "",
+      "description": "When a young student mysteriously disappears and the enchanted forest surrounding Hollow Oak Academy begins to weaken, Rowan Ashwhisker and the Midnight Society embark on another daring adventure. As they uncover ancient secrets and encounter a powerful guardian, the friends must work together to protect the magic that sustains their world.\n\nA captivating adventure filled with magical discoveries, unexpected dangers, and the enduring power of friendship, courage, and teamwork."
     }
   ]
 }
